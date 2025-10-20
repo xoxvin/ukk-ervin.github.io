@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Kontak - SMKN 4 Kota Tasikmalaya</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" />
+
+ <style>
+    .navbar {
+      background: rgba(10, 45, 90, 0.95);
+      backdrop-filter: blur(10px);
+      box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+      padding: 1rem 1.5rem;
+    }
+    .navbar .nav-link { color: #dbe9ff; margin-left: 1rem; transition: 0.3s; }
+    .navbar .nav-link:hover { color: #a8c9ff; transform: scale(1.05); }
+    .navbar .nav-link.active { color: #fff; position: relative; font-weight: 700; }
+    .navbar .nav-link.active::after {
+      content: '';
+      position: absolute;
+      bottom: -6px; left: 0; right: 0;
+      height: 3px; background: #a8c9ff;
+      border-radius: 2px; width: 50%; margin: 0 auto;
+    }
+
+    .hero {
+      background: url('https://smkn4tasikmalaya.netlify.app/assets/image/hero.jpg') center/cover no-repeat;
+      height: 55vh;
+      display: flex; align-items: center; justify-content: center;
+      color: white; text-shadow: 2px 2px 8px rgba(0,0,0,0.7);
+      position: relative;
+    }
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(0,0,0,0.55);
+    }
+    .hero h1 {
+      position: relative;
+      z-index: 2;
+      font-weight: 800;
+    }
+
+    .contact-container {
+      max-width: 500px;
+      background: white;
+      padding: 2rem;
+      border-radius: 20px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    }
+    .contact-container h3 {
+      color: #0a2d5a;
+      font-weight: 700;
+      margin-bottom: 1.5rem;
+      text-align: center;
+    }
+    .form-control {
+      border-radius: 12px;
+      padding: 0.75rem 1rem;
+    }
+    .btn-primary {
+      background: #0a2d5a;
+      border: none;
+      border-radius: 12px;
+      padding: 0.75rem;
+      transition: 0.3s;
+    }
+    .btn-primary:hover {
+      background: #0f3e85;
+      transform: translateY(-2px);
+    }
+
+    .info-box {
+      background: #0a2d5a;
+      color: white;
+      border-radius: 15px;
+      padding: 1.5rem;
+      text-align: center;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    }
+    .info-box i {
+      font-size: 1.8rem;
+      margin-bottom: 0.5rem;
+    }
+
+    footer {
+      background-color: #0a2d5a;
+      color: white;
+    }
+    .social-icons a {
+      color: #fff;
+      margin: 0 10px;
+      font-size: 1.4rem;
+      transition: 0.3s;
+    }
+    .social-icons a:hover {
+      color: #a8c9ff;
+      transform: scale(1.2);
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">SMKN 4 KOTA TASIKMALAYA</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Beranda</a></li>
+          <li class="nav-item"><a class="nav-link" href="profil.html">Profil</a></li>
+          <li class="nav-item"><a class="nav-link" href="Ekstrakulikuler.html">Ekstrakurikuler</a></li>
+          <li class="nav-item"><a class="nav-link" href="galeri.html">Galeri</a></li>
+          <li class="nav-item"><a class="nav-link" href="beritaterbaru.html">Berita terbaru</a></li>
+          <li class="nav-item"><a class="nav-link" href="Kontak.html">Kontak</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <h1>Hubungi Kami</h1>
+  </section>
+
+  <section class="container my-5">
+    <div class="d-flex justify-content-center">
+      <div class="contact-container">
+        <h3>Kirim Pesan Anda</h3>
+        <form>
+          <div class="mb-3">
+            <label for="nama" class="form-label">Nama Lengkap</label>
+            <input type="text" id="nama" class="form-control" placeholder="Masukkan nama Anda" required>
+          </div>
+          <div class="mb-3">
+            <label for="email" class="form-label">Alamat Email</label>
+            <input type="email" id="email" class="form-control" placeholder="Masukkan email Anda" required>
+          </div>
+          <div class="mb-3">
+            <label for="pesan" class="form-label">Pesan</label>
+            <textarea id="pesan" class="form-control" rows="4" placeholder="Tulis pesan Anda di sini..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary w-100">Kirim Pesan</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="container mb-5">
+    <div class="row g-4 justify-content-center">
+      <div class="col-md-3">
+        <div class="info-box">
+          <i class="fas fa-map-marker-alt"></i>
+          <h6 class="fw-bold">Alamat</h6>
+          <p>Jl. Depok, Sukamenak, Purbaratu, Kota Tasikmalaya</p>
+        </div>
+      </div>
+      <div class="col-md-3">
+        <div class="info-box">
+          <i class="fas fa-phone-alt"></i>
+          <h6 class="fw-bold">Telepon</h6>
+          <p>(0265) 312345</p>
+        </div>
+      </div>
+      <div class="col-md-3">
+        <div class="info-box">
+          <i class="fas fa-envelope"></i>
+          <h6 class="fw-bold">Email</h6>
+          <p>info@smkn4tasikmalaya.sch.id</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="container mb-5">
+    <div class="ratio ratio-16x9 rounded shadow">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3955.2371325908!2d108.24126547473064!3d-7.551582592457799!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e6f5785ac411ea3%3A0xeca62a55f74c87cf!2sSMKN%204%20Kota%20Tasikmalaya!5e0!3m2!1sid!2sid!4v1713865211217!5m2!1sid!2sid"
+        style="border:0;" allowfullscreen="" loading="lazy">
+      </iframe>
+    </div>
+  </section>
+
+  <footer class="text-center py-4">
+    <div class="container">
+      <p class="mb-2">&copy; 2025 SMKN 4 Kota Tasikmalaya.</p>
+      <div class="social-icons">
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-tiktok"></i></a>
+        <a href="#"><i class="fab fa-x-twitter"></i></a>
+        <a href="#"><i class="fab fa-whatsapp"></i></a>
+        <a href="#"><i class="fab fa-facebook"></i></a>
+        <a href="#"><i class="fab fa-youtube"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

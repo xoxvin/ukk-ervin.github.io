@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ekstrakurikuler - SMKN 4 Kota Tasikmalaya</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" />
+
+  <style>
+    .navbar {
+      background: rgba(10, 45, 90, 0.95);
+      backdrop-filter: blur(10px);
+      box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+      padding: 1rem 1.5rem;
+    }
+    .navbar .nav-link { color: #dbe9ff; margin-left: 1rem; transition: 0.3s; }
+    .navbar .nav-link:hover { color: #a8c9ff; transform: scale(1.05); }
+    .navbar .nav-link.active { color: #fff; position: relative; font-weight: 700; }
+    .navbar .nav-link.active::after {
+      content: '';
+      position: absolute;
+      bottom: -6px; left: 0; right: 0;
+      height: 3px; background: #a8c9ff;
+      border-radius: 2px; width: 50%; margin: 0 auto;
+    }
+    .hero {
+      background: url('https://smkn4tasikmalaya.netlify.app/assets/image/hero.jpg') center/cover no-repeat;
+      height: 60vh;
+      display: flex; align-items: center; justify-content: center;
+      color: white; text-shadow: 2px 2px 8px rgba(0,0,0,0.7);
+      position: relative;
+    }
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(0,0,0,0.55);
+    }
+    .hero h1 {
+      position: relative;
+      z-index: 2;
+      font-weight: 800;
+    }
+
+    .ekskul-card {
+      border: none;
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+      transition: transform 0.4s ease, box-shadow 0.4s ease;
+      background: #f9fbff;
+      position: relative;
+    }
+    .ekskul-card img {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+      object-position: center;
+      transition: transform 0.4s ease, filter 0.4s ease;
+      filter: brightness(90%) contrast(105%);
+    }
+    .ekskul-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    }
+    .ekskul-card:hover img {
+      transform: scale(1.07);
+      filter: brightness(100%);
+    }
+    .ekskul-card .card-body {
+      background: linear-gradient(180deg, #f9fbff, #e9f1ff);
+      color: #0a2d5a;
+    }
+    .ekskul-card .btn {
+      background-color: #0a2d5a;
+      border: none;
+      transition: 0.3s;
+    }
+    .ekskul-card .btn:hover {
+      background-color: #154c9c;
+      transform: scale(1.05);
+    }
+
+    footer {
+      background-color: #0a2d5a;
+      color: white;
+    }
+    .social-icons a {
+      color: #fff;
+      margin: 0 10px;
+      font-size: 1.4rem;
+      transition: 0.3s;
+    }
+    .social-icons a:hover {
+      color: #a8c9ff;
+      transform: scale(1.2);
+    }
+  </style>
+</head>
+<body>
+
+
+   <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">SMKN 4 KOTA TASIKMALAYA</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Beranda</a></li>
+          <li class="nav-item"><a class="nav-link" href="profil.html">Profil</a></li>
+          <li class="nav-item"><a class="nav-link" href="Ekstrakulikuler.html">Ekstrakurikuler</a></li>
+          <li class="nav-item"><a class="nav-link" href="galeri.html">Galeri</a></li>
+          <li class="nav-item"><a class="nav-link" href="beritaterbaru.html">Berita terbaru</a></li>
+          <li class="nav-item"><a class="nav-link" href="Kontak.html">Kontak</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <section class="hero">
+    <h1>Ekstrakurikuler SMKN 4 Kota Tasikmalaya</h1>
+  </section>
+
+  <section class="container my-5">
+    <div class="text-center mb-5">
+      <h2 class="fw-bold text-primary">Ekstrakurikuler Sekolah</h2>
+      <p class="text-muted">Temukan berbagai kegiatan menarik untuk menyalurkan minat dan bakat siswa SMKN 4 Kota Tasikmalaya.</p>
+    </div>
+
+    <div class="row g-4">
+      <script>
+        const ekskulList = [
+          { nama: "Boxing", img: "https://web-sekolah-tawny.vercel.app/_nuxt/boxi.B17rqw08.jpg", desc: "Mengasah ketangkasan, kekuatan fisik, dan sportivitas." },
+          { nama: "Voli", img: "https://web-sekolah-tawny.vercel.app/_nuxt/voli.CWmBNJvq.jpg", desc: "Menumbuhkan kerja sama tim dan semangat juang." },
+          { nama: "Bulu Tangkis", img: "https://web-sekolah-tawny.vercel.app/_nuxt/bultang.dnbauifs.jpg", desc: "Olahraga cepat yang melatih refleks dan strategi." },
+          { nama: "Futsal", img: "https://web-sekolah-tawny.vercel.app/_nuxt/futsal.BLhIBqzK.jpg", desc: "Menanamkan semangat tim dan kedisiplinan di lapangan." },
+          { nama: "Sepak Bola", img: "https://web-sekolah-tawny.vercel.app/_nuxt/sepak.Bn50BOOv.jpg", desc: "Olahraga favorit siswa dengan semangat kompetisi tinggi." },
+          { nama: "Perisai Diri", img: "https://web-sekolah-tawny.vercel.app/_nuxt/pd.BUD6DakP.jpg", desc: "Belajar bela diri, disiplin, dan kepercayaan diri." },
+          { nama: "Basket", img: "https://web-sekolah-tawny.vercel.app/_nuxt/bskt.c2-G4Eus.jpg", desc: "Menumbuhkan ketangkasan, kekuatan, dan koordinasi." },
+          { nama: "PKS", img: "https://web-sekolah-tawny.vercel.app/_nuxt/ks.CXv3QUJt.jpg", desc: "Menanamkan kedisiplinan dan tanggung jawab." },
+          { nama: "PMR", img: "https://web-sekolah-tawny.vercel.app/_nuxt/pmr.BOmGoy_Q.jpg", desc: "Belajar pertolongan pertama dan jiwa kemanusiaan." },
+          { nama: "Paskibra", img: "https://web-sekolah-tawny.vercel.app/_nuxt/paskib.D4NzW5Pg.jpg", desc: "Membentuk karakter disiplin dan cinta tanah air." },
+          { nama: "Pramuka", img: "https://web-sekolah-tawny.vercel.app/_nuxt/pramuk.DwXMHsR8.jpg", desc: "Melatih kemandirian, kepemimpinan, dan kerja sama." },
+          { nama: "PLH", img: "https://web-sekolah-tawny.vercel.app/_nuxt/plh.BJVb1d8R.jpg", desc: "Menumbuhkan kesadaran terhadap lingkungan hidup." },
+          { nama: "Rohis", img: "https://web-sekolah-tawny.vercel.app/_nuxt/rohis.D44E_ZGr.jpg", desc: "Meningkatkan keimanan dan akhlak siswa." },
+          { nama: "Seni", img: "https://web-sekolah-tawny.vercel.app/_nuxt/seni.Vv4aX6zv.jpg", desc: "Mengembangkan kreativitas dalam seni musik, tari, dan rupa." },
+          { nama: "Cinematografi", img: "https://web-sekolah-tawny.vercel.app/_nuxt/cineam.BSgSd7Nd.jpg", desc: "Belajar membuat film, editing, dan fotografi kreatif." },
+          { nama: "IT Club", img: "https://web-sekolah-tawny.vercel.app/_nuxt/it.BYa_G51_.jpg", desc: "Ekskul teknologi untuk mengasah kemampuan digital siswa." }
+        ];
+
+        document.write(
+          ekskulList.map(e => `
+            <div class="col-md-4 col-lg-3">
+              <div class="card ekskul-card">
+                <img src="${e.img}" alt="${e.nama}" class="card-img-top">
+                <div class="card-body text-center">
+                  <h5 class="card-title fw-bold">${e.nama}</h5>
+                  <p class="card-text small">${e.desc}</p>
+                  <a href="#" class="btn btn-primary btn-sm">Lihat Selengkapnya</a>
+                </div>
+              </div>
+            </div>
+          `).join('')
+        );
+      </script>
+    </div>
+  </section>
+
+  <footer class="text-center py-4">
+    <div class="container">
+      <p class="mb-2">&copy; 2025 SMKN 4 Kota Tasikmalaya.</p>
+      <div class="social-icons">
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-tiktok"></i></a>
+        <a href="#"><i class="fab fa-x-twitter"></i></a>
+        <a href="#"><i class="fab fa-whatsapp"></i></a>
+        <a href="#"><i class="fab fa-facebook"></i></a>
+        <a href="#"><i class="fab fa-youtube"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
